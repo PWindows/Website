@@ -332,7 +332,7 @@ h6 {
 /*Landing Hero*/
 .landing {
   height: 100vh;
-  background-image: url("../mojang/img/bg-grass.png");
+  background-image: url("../mojang/img/bg-snow.png");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
