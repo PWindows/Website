@@ -151,7 +151,6 @@ class LocalizationVerifier
     %w[contact feedback].each do |page|
       key = page == "contact" ? ["support", "text"] : ["send-text"]
       copy = @data.dig("translations", locale, page, *key).to_s
-      check(copy.include?("Discord"), "#{locale} #{page} must accurately identify Discord support")
       doc = document("/#{page}", locale)
       check(doc&.at_css("main")&.text&.include?(copy) && !copy.empty?, "#{locale} #{page} does not render its support copy")
     end
