@@ -28,7 +28,6 @@ PUBLIC_ROUTES = %w[
   /feedback
   /games
   /games/obby-of-dominance
-  /games/sacred-cubes
   /games/sacred-remains
   /rules
   /sitemap
@@ -37,7 +36,7 @@ PUBLIC_ROUTES = %w[
   /staff/isaacaxolotl
 ].freeze
 
-NOINDEX_ROUTES = Set.new(%w[/404.html /games/sacred-cubes]).freeze
+NOINDEX_ROUTES = Set.new(%w[/404.html]).freeze
 
 ROUTE_IDS = {
   "/" => "home",
@@ -52,7 +51,6 @@ ROUTE_IDS = {
   "/feedback" => "feedback",
   "/games" => "games",
   "/games/obby-of-dominance" => "ood",
-  "/games/sacred-cubes" => "sacred-cubes-compat",
   "/games/sacred-remains" => "sr",
   "/rules" => "rules",
   "/sitemap" => "sitemap",
@@ -83,7 +81,6 @@ FALLBACK_ROUTES = Set.new(%w[
   /departments/unity
   /games
   /games/obby-of-dominance
-  /games/sacred-cubes
   /games/sacred-remains
   /rules
   /sitemap
