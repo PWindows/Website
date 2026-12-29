@@ -57,7 +57,7 @@ jobs:
       - name: Check browser behavior
         run: |
           THEME_ROOT=$(bundle show pwindows-theme)
-          npm ci --prefix "$THEME_ROOT/tools/browser"
+          npm install --prefix "$THEME_ROOT/tools/browser"
           npm exec --prefix "$THEME_ROOT/tools/browser" -- playwright install --with-deps chromium
           BROWSER_SITE=website WEBSITE_SITE_DIR="$PWD/_site" npm --prefix "$THEME_ROOT/tools/browser" test
       - name: Upload artifact
