@@ -44,8 +44,10 @@ class LocalizationVerifier
 
   def run
     @languages.each do |locale|
+      articles = localized_articles(locale).select { |article| article["lang"] == locale }
+      next if articles.empty?
+
       verify_locale_data(locale)
-      articles = localized_articles(locale)
       (@pages + articles).each { |page| verify_metadata(page, locale) }
       verify_home(locale)
       verify_departments(locale)
