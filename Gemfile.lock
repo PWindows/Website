@@ -1,6 +1,6 @@
 GIT
   remote: https://github.com/PWindows/website-common.git
-  revision: 8c27c5b07542131937a695252a57bef4ade3785b
+  revision: 84b2bbeae9516ddc485f0e41f0dda3b680169874
   branch: main
   specs:
     pwindows-theme (1.0.0)
